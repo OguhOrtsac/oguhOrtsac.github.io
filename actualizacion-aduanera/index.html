@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="light dark"><link rel="icon" href="data:,"><title>Actualización aduanera para Karla</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700;800;900&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,700;1,6..72,500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef2f3;--card:#fff;--ink:#14242c;--mut:#5c6d76;--line:#d5dee2;--teal:#0b6b62;--teal2:#e0f0ed;--navy:#123240;--amber:#b86a00;--amberbg:#fff3df;--red:#a83a32;--redbg:#fdecea;--green:#176b3a;--bbg:#e3ebf2;--bink:#2f526d}
+@media(prefers-color-scheme:dark){:root{--bg:#0d171d;--card:#16242d;--ink:#e8f0f3;--mut:#a7b8c0;--line:#2a3d47;--teal:#4fc4b4;--teal2:#143631;--navy:#0a2533;--amber:#f0b15e;--amberbg:#332510;--red:#f09a92;--redbg:#361a18;--green:#7bd49a;--bbg:#1d3242;--bink:#a9c8de}}
+*{box-sizing:border-box}html{overflow-anchor:none;scroll-behavior:auto}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Libre Franklin",system-ui,sans-serif;line-height:1.58;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+a{color:var(--teal);overflow-wrap:anywhere}button{min-height:40px;font:inherit;cursor:pointer}
+.wrap{max-width:1040px;margin:auto;padding:0 18px 70px}
+.howto{margin:22px 0 4px}.howto>p{max-width:780px}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+.legend div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;font-size:.88rem;color:var(--mut)}
+.legend p{margin:7px 0 0}
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);padding:10px 0;display:flex;gap:7px;flex-wrap:wrap}
+nav button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:8px 13px;font-weight:700;font-size:.86rem}
+nav button[aria-selected=true]{background:var(--teal);color:#fff;border-color:var(--teal)}
+main{min-height:100vh;min-height:100dvh}
+section{display:none}section.on{display:block;padding-top:2px}
+h2{font-family:Newsreader,serif;font-size:2rem;line-height:1.1;margin:28px 0 8px}h3{font-size:1.12rem;margin:26px 0 8px}h4{margin:0 0 6px}
+p{margin:8px 0}.mut{color:var(--mut)}.small{font-size:.85rem}
+.say{background:var(--teal2);border:1px solid color-mix(in srgb,var(--teal) 35%,transparent);border-radius:18px;padding:20px;margin:16px 0}
+.say .lab,.warn .lab{font-size:.72rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:var(--teal)}
+.say blockquote{font-family:Newsreader,serif;font-size:1.28rem;line-height:1.4;margin:8px 0 0}
+.warn{background:var(--amberbg);border-radius:16px;padding:16px 18px;margin:14px 0}.warn .lab{color:var(--amber)}
+.danger{background:var(--redbg);border-radius:16px;padding:16px 18px;margin:12px 0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.card .n{font-family:Newsreader,serif;font-size:1.7rem;color:var(--teal);line-height:1}
+.tag{display:inline-block;font-size:.72rem;font-weight:800;padding:2px 7px;border-radius:99px;background:var(--teal2);color:var(--teal);vertical-align:middle}
+.tag{line-height:1.35}.tag.b{background:var(--bbg);color:var(--bink)}.tag.c{background:var(--amberbg);color:var(--amber)}.tag.d{background:var(--redbg);color:var(--red)}
+.src{font-size:.8rem;color:var(--mut)}ul{padding-left:20px}li{margin:6px 0}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:14px;overflow:hidden;font-size:.92rem}
+th,td{text-align:left;padding:12px;border-bottom:1px solid var(--line);vertical-align:top}th{background:var(--navy);color:#fff}
+.chain{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0}.chain span{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:.85rem;font-weight:700}.chain i{align-self:center;color:var(--teal);font-style:normal}
+.contact h4{font-size:1.05rem}.contact .row{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.copy{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:99px;padding:6px 11px;font-size:.82rem;font-weight:700;min-height:36px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 16px;margin:9px 0}summary{font-weight:800;padding:12px 0;cursor:pointer;min-height:40px}
+.gloss{display:grid;grid-template-columns:1fr 1fr;gap:0 22px}.gloss div{padding:11px 0;border-bottom:1px solid var(--line);font-size:.92rem}
+.foot{margin-top:40px;color:var(--mut);font-size:.85rem;border-top:1px solid var(--line);padding-top:16px}
+@media(max-width:760px){.legend{grid-template-columns:1fr}.grid,.grid2,.gloss{grid-template-columns:1fr}
+table,thead,tbody,tr,th,td{display:block}thead{display:none}tr{border-bottom:2px solid var(--line);padding:8px 0}td{border:0;padding:6px 14px}td:first-child{font-weight:800;font-size:1rem}}
+</style></head><body><div class="wrap">
+
+
+<nav id="tabs" role="tablist"></nav>
+<main id="main">
+
+<section data-t="Resumen">
+<h2>Resumen para la entrevista</h2>
+<p class="small mut" style="margin-top:0">Preparación para la entrevista · Fecha de corte: 10 de diciembre de 2026</p>
+<div class="say"><div class="lab">Tu frase central — dila así</div><blockquote>“Su IA ya cotiza rápido la pieza. Yo hago que el precio total sea defendible: cada renglón con fuente, vigencia y supuesto, y lo que no se puede cerrar se dice antes de vender. Junto agencias, brokers, bodegas y transportistas con respaldo; mantengo tarifas vivas; pongo reglas y excepciones al cotizador; y cuando algo se sale del guion, sé a quién llamarle. No compito con la IA: la alimento y la audito.”</blockquote></div>
+<div class="howto">
+<p><strong>Qué significan las etiquetas que acompañan cada dato.</strong> Sirven para saber qué puede afirmar Karla en la entrevista y qué tiene que decir con cuidado, porque no es lo mismo un dato probado que un anuncio.</p>
+<div class="legend" aria-label="Qué significa cada etiqueta">
+<div><span class="tag">Dato oficial</span><p>Lo publica la autoridad: ANAM, CBP, SAT, una ley o el diario oficial. Esto se puede afirmar tal cual.</p></div>
+<div><span class="tag b">Lo dice la empresa o el gobierno estatal</span><p>Es un anuncio o lo que la empresa pone en su página; la autoridad no lo ha probado. Se dice como «según ellos».</p></div>
+<div><span class="tag c">Dato de prensa o fuente secundaria</span><p>Sirve de referencia, pero no es dato duro. No afirmarlo como seguro.</p></div>
+<div><span class="tag d">Solo se sabe pidiendo cotización</span><p>No está publicado en ningún lado: ese precio o esa tarifa solo sale pidiéndolo directo.</p></div></div>
+<p class="small mut"><strong>[Por confirmar]</strong> no significa que sea falso: significa que no consta en la página propia que se leyó, así que no se presenta como seguro. Y si la fuente original no se pudo abrir, la cifra se marca como dato de prensa o fuente secundaria, aunque esa fuente cite el Federal Register o el DOF.</p>
+</div>
+<h3>Tus tres cartas</h3><div class="grid">
+<div class="card"><div class="n">1</div><h4>Dos rutas, cuando convenga</h4><p>Colombia y Nuevo Laredo cotizadas cuando el modo lo justifique — LTL/FTL y bodega; en paquetería manda la red del operador — por <strong>costo total y confiabilidad</strong>, no por moda.</p></div>
+<div class="card"><div class="n">2</div><h4>El origen decide el precio</h4><p>En 2026 un radiador de auto listado, producto de México y con T-MEC bien reclamado, puede entrar <strong>0% de arancel</strong>; el mismo sin calificar, <strong>2.5% + 25%</strong> de Sección 232; y si el origen real es China aunque salga de México, puede <strong>pasar de 50%</strong>.</p><p class="src">Sección 232: dato oficial de CBP, desde 3-may-2025; alcance por uso y origen China: dato de prensa o fuente secundaria sobre HTSUS Rev. 24. Detalle en «Cómo se cotiza».</p></div>
+<div class="card"><div class="n">3</div><h4>Oportunidad en dos tiempos</h4><p>Hoy Colombia ya es alternativa real y menos saturada. Mañana, la autopista San Luis–Matehuala + Interserrana pueden evitar Saltillo, pero <strong>el tramo serrano aún no conecta</strong>. Oportunidad que viene, no promesa hoy.</p><p class="src">Conteo del operador FY2026: dato oficial de la Ciudad de Laredo; Interserrana: lo que dicen Nuevo León y la prensa en 2026. Detalle en «Colombia vs. Nuevo Laredo».</p></div></div>
+<div class="warn"><div class="lab">No digas “menos impuestos en Colombia”</div><p>Hubo un anuncio general de 50% en “derechos aduaneros” a fin de octubre de 2026 <span class="tag c">Dato de prensa o fuente secundaria</span> y en noviembre el paquete Jalisco lo precisó como <strong>derechos del Puerto Fronterizo</strong> para electrónicos de Jalisco. Ninguno publica tarifa, vigencia ni requisitos, y ninguno toca IGI, IVA o DTA federales ni los aranceles de EE.UU.</p></div>
+
+<h3>Las 5 frases riesgosas — y la forma segura de decirlas</h3>
+<div id="risky"></div>
+</section>
+
+<section data-t="Colombia vs. Nuevo Laredo">
+<h2>Colombia contra Nuevo Laredo</h2>
+<p><strong>Puente Colombia-Solidaridad</strong>, Colombia, Anáhuac, N.L., frente a Laredo, Texas. Terminado el 31 de julio de 1991 según TxDOT, puente de ocho carriles <span class="tag">Dato oficial</span> — <strong>no es nuevo; di “desde 1991”</strong>. Aduana de Colombia, <strong>clave 80, sección 0 (80/0)</strong>; “800” es forma coloquial de agencias, no la clave del pedimento. Nuevo Laredo es 24 <span class="tag">Dato oficial · DOF</span>.</p>
+<div class="grid2">
+<div class="card"><h4>Colombia · horarios</h4><p>ANAM: Carr. Nuevo Laredo–Piedras Negras km 34.5. Importación/exportación L-V 8:00-22:30, sáb 8-16; domingo exportación 8-15, importación cerrada. Horario ordinario: los servicios extraordinarios se solicitan, no se suponen <span class="tag">Dato oficial · ANAM</span></p><p class="small">Puerto Colombia publica ventanas más cortas (sáb exportación 8-15, dom 10-14) <span class="tag b">Lo dice la empresa o el gobierno estatal</span>. <strong>Para cotizar manda la ventana más corta de las tres — ANAM, puerto/recinto y CBP — confirmada el día con la agencia.</strong> Entre semana ANAM cierra 22:30 aunque CBP siga a medianoche.</p></div>
+<div class="card"><h4>Nuevo Laredo · horarios</h4><p>Anexo 4 RGCE 2026: importación L-V 8-24, sáb/dom 8-16; exportación L-V 7-23, sáb/dom 8-15 <span class="tag">Dato oficial</span>.</p><p class="small">Desde el 5-sep-2026 un piloto CBP/ANAM abre World Trade los <strong>sábados 8:00-19:00</strong>; prensa local del 2-dic dice que se extendió del 5-dic-2026 al 6-mar-2027, revocable si no hay volumen <span class="tag c">Dato de prensa o fuente secundaria</span>. <strong>El sábado, hoy Nuevo Laredo tiene más ventana que Colombia.</strong> CBP puerto 2304, ficha modificada 13-nov-2025 <span class="tag">Dato oficial</span>.</p></div></div>
+
+<h3>Tres proyectos que no se mezclan</h3>
+<table><thead><tr><th>Proyecto</th><th>Estado al 10-dic-2026</th></tr></thead><tbody>
+<tr><td>Colombia: 2 puentes nuevos</td><td>Samuel García, 28-ago-2026: dos puentes, “de 7 a 14 líneas para la carga”, US$200 millones “por partes iguales Texas y Nuevo León”, inicio may-2027 <span class="tag b">Lo dice la empresa o el gobierno estatal · anuncio</span>. El socio de EE.UU. es la <strong>Ciudad de Laredo</strong>, no “Texas”, y no hay convenio de financiamiento publicado. Permiso presidencial de EE.UU. del <strong>13-jun-2025</strong>: dos cuerpos nuevos de 4 carriles comerciales; <strong>caduca en jun-2030 si no empieza la construcción</strong> <span class="tag">Dato oficial</span>. Circulación: 8 actuales + 8 nuevos = <strong>16</strong>; el “7→14” del discurso no está definido en documento técnico. Prensa nov-2026 habla de casi US$137 millones que Laredo cubriría con bonos <span class="tag c">Dato de prensa o fuente secundaria</span>, sin documento de la Ciudad localizado. Sin calendario binacional único: NL dice inicio may-2027 y fin 2029; Laredo (sep-2025) ponía construcción desde may-2029 y fin a finales de 2030 <span class="tag c">Dato de prensa o fuente secundaria</span>. <strong>Anuncio + permiso ≠ obra. No cotizar capacidad futura.</strong><br><em>Frase segura: “ocho carriles nuevos de carga autorizados; cuántas casetas de inspección operen es otra cosa”.</em></td></tr>
+<tr><td>Nuevo Laredo III / Comercio Mundial</td><td>TxDOT: cuerpo nuevo de <strong>8 carriles hacia el norte + 2 más hacia el sur</strong> en el actual (8→10) = 18; evaluación ambiental en borrador en mar-2026 <span class="tag">Dato oficial</span>. Ojo: para la Ciudad de Laredo, <strong>Bridge III es Colombia y Bridge IV es World Trade</strong>. Inversión contradictoria: Economía de Tamaulipas (3-dic-2026) “superior a $1,800 mdp” <span class="tag b">Lo dice la empresa o el gobierno estatal</span>; Obras Públicas (26-nov-2026) $500 y cerca de $600 mdp el mismo día <span class="tag c">Dato de prensa o fuente secundaria</span>. El 9-dic-2026 prensa reportó adjudicada la primera etapa por $163.9 mdp, la oferta alta <span class="tag c">Dato de prensa o fuente secundaria</span>; actas oficiales no localizadas. Carriles nuevos operando: no antes de 2028 en el escenario del operador.</td></tr>
+<tr><td>Nuevo Laredo 4/5</td><td>Presentación Banobras, 17-sep-2026: <strong>puente de 12 carriles y acceso de 6 carriles de ~3.5 km</strong>, cerca del km 18 de la México 85, en estructuración y con trazado sin definir <span class="tag c">Dato de prensa o fuente secundaria</span>. La planeación previa de SICT era de 4 carriles. I-35/I-69 son corredores a los que se integraría, no entronque directo. Permiso presidencial del 3-oct-2024 a Southwebb Bridge Company LLC (privado); caduca oct-2029 si no empieza <span class="tag">Dato oficial</span>. Al 10-dic no hay obra documentada.</td></tr>
+</tbody></table>
+<p class="small"><strong>La Gloria-Colombia:</strong> 107.74 km = 56.5 km nuevos tipo A2 (<strong>un carril por sentido</strong>) + 51.24 km de ampliación <span class="tag b">Lo dice la empresa o el gobierno estatal</span>. El tramo nuevo no es autopista de cuatro. La ampliación de la estatal 001 Norte Salinas Victoria-Anáhuac se anunció en ago-2026 sin km, costo ni fecha; <strong>Green Corridors</strong> es otro proyecto: viaducto elevado automatizado privado, no esperado antes de 2031 según prensa <span class="tag c">Dato de prensa o fuente secundaria</span>.</p>
+
+<h3>Cruces: la contradicción que debes conocer</h3>
+<p>Las cifras estatales ni entre sí coinciden: 6 mil diarios (oct-2024), 7 mil tráileres (feb-2026), 8 mil (ago-2026), “más de 10,000 hoy” en otra nota; meta 15 mil en 2030. Ninguna publica metodología, sentido, ni si son vehículos, pedimentos u operaciones <span class="tag b">Lo dice la empresa o el gobierno estatal</span>.</p>
+<p>El conteo verificable es el del operador. <strong>La Ciudad de Laredo cuenta vehículos comerciales que pagan peaje hacia el sur (EE.UU. → México), por puente.</strong> No es tu sentido (exportación al norte): es el mejor termómetro público de tamaño relativo <span class="tag">Dato oficial</span>. Año fiscal = 1-oct a 30-sep.</p>
+<div class="grid">
+<div class="card"><div class="n">295,986</div><p>Colombia comercial, FY2026 hacia el sur <span class="tag">Dato oficial</span></p></div>
+<div class="card"><div class="n">2,679,455</div><p>Comercio Mundial, FY2026 hacia el sur <span class="tag">Dato oficial</span></p></div>
+<div class="card"><div class="n">9.9% · −9.1%</div><p>Colombia es 9.9% de los dos puentes comerciales (90.1% Comercio Mundial) y bajó 9.1% contra FY2025. Ritmo FY2026: ~946/día lunes-sábado. Aun duplicando por ambos sentidos serían ~1,900/día, no 7,000-10,000.</p></div></div>
+<div class="say"><div class="lab">Frase seria</div><blockquote>“Con el conteo del operador, Colombia movió en el año fiscal 2026 unos 296 mil vehículos comerciales hacia el sur, cerca de uno de cada diez de los Dos Laredos, y bajó 9% ese año. El gobierno estatal habla de 7 a 10 mil diarios sin publicar metodología; yo cotizo con el conteo del puente y con la espera de CBP del día, no con el discurso. Por eso hay capacidad, y por eso hay menos ecosistema.”</blockquote></div>
+
+<h3>Carriles e incentivos</h3>
+<ul>
+<li><strong>FAST:</strong> CBP exige que <strong>cada eslabón — fabricante, transportista, conductor e importador — esté certificado CTPAT</strong>, y conductor con tarjeta FAST vigente; en frontera sur eso incluye al fabricante mexicano. Un eslabón fuera = no hay FAST. La OEA mexicana por sí sola no abre el carril <span class="tag">Dato oficial · CBP</span>. SENTRI/Ready son ligeros.</li>
+<li><strong>Piloto de vacíos:</strong> desde el 14-sep-2026, 90 días, tractores y remolques <strong>vacíos</strong> L-V desde las 7:00 hacia el norte. El día 90 es el <strong>12-dic-2026</strong>; al corte seguía vigente y no se localizó aviso de continuidad <span class="tag">Dato oficial · CBP 2-sep-2026</span>. Para autopartes cargadas no adelanta nada.</li>
+<li><strong>Paquete Jalisco (nov-2026):</strong> carril exclusivo de electrónicos, horario preferente 7:00-8:00, patio/pensión gratuita, “movilidad 24/7” y 50% en derechos del puerto, para cargamentos y electrónicos de Jalisco <span class="tag b">Lo dice la empresa o el gobierno estatal · Puerto Colombia</span>. “Menos de 20 minutos” viene de prensa <span class="tag c">Dato de prensa o fuente secundaria</span>. <strong>Choque operativo: a las 7:00-8:00 CBP solo admite vacíos y ANAM abre 8:00</strong> — un cargamento no puede cruzar cargado en esa hora con las reglas publicadas. A autopartes no le aplica salvo extensión por escrito de CODEFRONT <span class="tag d">No publicado: hay que pedirlo por escrito</span>.</li></ul>
+<div class="grid2">
+<div class="card"><h4>Ventajas de Colombia</h4><p>Menor saturación; puerto autorizado para materiales peligrosos y apto para sobredimensionados según el operador — no digas “el único” sin clase y número ONU <span class="tag b">Lo dice la empresa o el gobierno estatal</span>; salida a Monterrey sin zona urbana de Nuevo Laredo.</p></div>
+<div class="card"><h4>Desventajas</h4><p>~35 km del Puente del Comercio Mundial y ~40 km del centro de Laredo, menos agencias/bodegas/transfer, cierre mexicano 22:30, sábado corto, domingo solo exportación en ventana corta, tramo nuevo La Gloria de un carril por sentido, dependencia de un cruce. Las esperas CBP varían por hora: consúltalas el día, nunca prometas el promedio político.</p></div></div>
+
+<h3>La carretera por Matehuala: no es una sola súper carretera</h3>
+<p>Son <strong>dos proyectos + la 57 existente</strong>.</p>
+<div class="grid2">
+<div class="card"><h4>1 · Autopista San Luis Potosí–Matehuala</h4><p>Privada concesionada, <strong>118 km</strong>, 4 carriles, inversión privada superior a $22,000 mdp, entronques Villa de Arista, El Peyote y Matehuala, conclusión prevista <strong>primer semestre de 2027</strong> <span class="tag b">Lo dice la empresa o el gobierno estatal · SLP</span>. No afirmes concesionaria actual sin título: en 2024 se presentó Grupo Valoran y en nov-2026 el gobierno va con Grupo Meta <span class="tag c">Dato de prensa o fuente secundaria</span>. 118 km no son toda la distancia capital-Matehuala por la 57. Libramiento Ventura-El Peyote en operación desde ago-2024, ahorro anunciado de hasta 30 minutos sin medición publicada <span class="tag b">Lo dice la empresa o el gobierno estatal</span>. Tarifa completa no verificada <span class="tag d">Solo se sabe pidiendo cotización</span>.</p></div>
+<div class="card"><h4>2 · Carretera Interserrana (NL)</h4><p><strong>81.4 km</strong> en notas 2026 y 87 km en fichas anteriores, 4 carriles, MEX-57 San Roberto/Galeana a MEX-085 Montemorelos <span class="tag c">Dato de prensa o fuente secundaria</span>. “Será gratis” se anunció al arrancar las ingenierías, años atrás <span class="tag b">Lo dice la empresa o el gobierno estatal</span>; en 2026 el tramo 2 se plantea público-privado según prensa: <strong>no prometas carretera gratuita</strong>. Tramo 1, 90%; tramo 3, 80-90% (boletín 21-jul-2026), sin acta de conclusión localizada. El “80% global” no cuadra: si faltan 37 de 81.4 km, lo hecho es ~55% de longitud. <strong>Tramo 2 serrano: 37-38 km con túneles, sin construir y sin financiamiento cerrado.</strong> Se rechazó la reserva de $7,500 mdp en el PEF 2027 <span class="tag c">Dato de prensa o fuente secundaria</span>. 2029 es escenario optimista, no fecha. <strong>Hoy no es ruta continua de carga SLP-Monterrey.</strong></p></div></div>
+<p class="small">Aparte va el paquete federal Ruta 57 de Banobras (sep-2026, 19 obras) <span class="tag c">Dato de prensa o fuente secundaria</span> — no lo confundas con las dos estatales.</p>
+<p><strong>Conexión futura:</strong> Bajío/SLP → autopista a Matehuala → 57 a San Roberto → Interserrana → 85/Periférico Monterrey (evita Saltillo) → Monterrey-Nuevo Laredo y desvío La Gloria-Colombia o 001 Norte → Colombia. <strong>Hoy:</strong> 57 por Matehuala-Saltillo-Monterrey o rutas existentes; Colombia ya usable vía La Gloria.</p>
+<div class="warn"><div class="lab">El ahorro de tiempo: discursos, no medición</div><p>Técnico de NL, may-2025: “aproximadamente 1 hora” <span class="tag b">Lo dice la empresa o el gobierno estatal</span>. Samuel jul-2026: “casi 2 horas y casi 100 kilómetros”; 10-nov-2026: “121 kilómetros, una hora y media menos”, y en el mismo acto otra nota le recoge “como tres horas” <span class="tag c">Dato de prensa o fuente secundaria</span>. Gallardo sumó ambas obras inconclusas con cifras distintas según la nota <span class="tag c">Dato de prensa o fuente secundaria</span>. <strong>Las “2-3 horas” salen de sumar discursos incompatibles.</strong></p>
+<p><em>Lo defendible: “las estimaciones oficiales de la Interserrana van de 1 hora a casi 2, y de casi 100 a 121 km, según quién y cuándo lo diga; ninguna es medición con tráiler cargado. Yo no meto ninguna a una cotización hasta medirla abierta, con casetas, pendientes y restricciones a pesados.”</em></p></div>
+
+<h3>“Menos impuestos”, desarmado</h3>
+<ul>
+<li><strong>Documentado:</strong> anuncio general oct-2026 (prensa) y paquete Jalisco nov-2026 (página del puerto). <strong>No localizado en primaria:</strong> concepto tarifario exacto, monto base, vigencia, requisitos, si aplica a importación, exportación o ambas, ni a público general <span class="tag d">No publicado: pedirlo a CODEFRONT por escrito</span>.</li>
+<li><strong>Separar cinco cosas:</strong> los derechos o peaje del puerto-puente estatal, que es lo único que Nuevo León puede descontar; las casetas; el patio o pensión; el IGI, el IVA y el DTA federales, que un gobernador <strong>no</strong> baja; y los aranceles de EE.UU., que tampoco.</li>
+<li><strong>Escala:</strong> un tercero sin fecha atribuye a CODEFRONT camión 6-9 ejes $316 MXN y 4-5 ejes $244 <span class="tag c">Dato de prensa o fuente secundaria · solo orden de magnitud</span>. Si el 50% recayera sobre un peaje así, el ahorro sería ~$122-$158 por tráiler, no el arancel de una caja. Como el concepto no está confirmado, no se estima en cotización.</li>
+<li><strong>Peaje del otro lado:</strong> Ordenanza 2026-O-114 de la Ciudad de Laredo (15-jun-2026): peaje <strong>hacia el sur</strong> comercial US$4.75 por eje hoy, $5.25 el 1-ene-2027, $5.75 en 2028, $6.25 en 2029 <span class="tag">Dato oficial</span>. Es el regreso a México. Sumar ambos peajes a la ida es error de cotización.</li>
+<li><strong>Polo Plan México Anáhuac:</strong> el “paraíso fiscal” del discurso no está en el decreto federal (DOF 22-may-2025): deducción inmediata del 100% de bienes nuevos de activo fijo 2025-2030 y 25% adicional de gastos incrementales de capacitación o innovación, a quien se instale dentro del polo <span class="tag">Dato oficial</span>. No elimina ISR ni menciona IVA/IGI. Es para quien invierte, no para quien cruza un radiador.</li></ul>
+<div class="say"><div class="lab">Cómo lo dices tú</div><blockquote>“Veo una oportunidad en dos tiempos. Hoy, Colombia ya es alternativa real y menos saturada, y yo cotizaría las dos rutas cuando el modo lo justifique, sabiendo que el sábado Nuevo Laredo hoy abre más tarde. Mañana, cuando conecte la Interserrana con la autopista de Matehuala, el Bajío y San Luis pueden evitar Saltillo; quiero tener contactos y reglas listas antes de que se sature. Pero no les voy a prometer tres horas ni menos impuestos: el tramo serrano no está terminado ni financiado, y el descuento anunciado es de derechos del puerto y ni su alcance está publicado. Lo que sí prometo es medirlo con embarques reales y meterlo al cotizador cuando convenga por costo total.”</blockquote></div>
+</section>
+
+<section data-t="Contactos">
+<h2>Contactos reales para llevar</h2>
+<p class="mut">Verificados en la página propia de cada empresa al 10-dic-2026, salvo nota. Las certificaciones son lo que publica la propia empresa en su página, sin alcance ni vigencia salvo que se diga. <strong>Sin reseñas ni estrellas, a propósito:</strong> lo localizable mezcla sucursales y directorios sin criterio comparable; una agencia B2B se juzga por patente o autorización, referencias del mismo giro, tiempo de respuesta a una cotización real y embarques de prueba.</p>
+<div class="grid2" id="contacts"></div>
+
+<h3>Paquetería internacional</h3>
+<p>DHL Express MX publica que para <strong>cuentas comerciales</strong> ofrece DDP y DDU y que el despacho de aduanas está incluido en el precio puerta a puerta; aparte publica cargos por declaración, partidas múltiples, liberación formal, permisos, inspección y almacenamiento. <strong>Despacho incluido ≠ aranceles incluidos</strong>, y su tabla de cargos enlazada dice válida desde el 1-ene-2027: no la cites como vigente al 10-dic-2026 <span class="tag b">Lo dice la empresa o el gobierno estatal</span>. FedEx y UPS publican cargos aduanales accesorios propios; qué incluye cada servicio, límites y montos para una cuenta mexicana se confirma por servicio y cuenta <span class="tag d">Solo se sabe pidiendo cotización</span>.</p>
+
+<div class="warn"><div class="lab">Precio, derecho</div><p><strong>En las páginas propias revisadas al 10-dic-2026 ninguna de estas agencias publica su tarifa completa</strong> (honorarios, previo, transfer, bodega); Grupo Ei anuncia tarifa flat sin monto. Todo precio de agencia es cotización directa <span class="tag d">Solo se sabe pidiendo cotización</span>. Los honorarios no están regulados: dos blogs de <em>importación</em> citan $3,500-8,000 MXN por operación estándar y hasta $15,000 en complejas, pero se contradicen en el ad valorem y en el previo, sin metodología ni tarifa de exportación terrestre <span class="tag c">Dato de prensa o fuente secundaria</span>. Orden de magnitud para no llegar en blanco, <strong>no renglón cotizable</strong>.</p>
+<p>DTA de exportación 2026: cuota fija de <strong>$462.86</strong> por operación, $463 redondeado <span class="tag b">Empresa o gobierno estatal y prensa</span>. Prevalidación 2026: <strong>$350 MXN por pedimento más IVA</strong> <span class="tag c">Dato de prensa o fuente secundaria</span>. Confirmar desglose en la cuenta de gastos.</p></div>
+
+<h3>Los mismos datos a las 6 agencias</h3>
+<p>RFC/exportador e importador de registro en EE.UU., origen/destino con CP, Incoterm con lugar exacto, descripción técnica/fotos/número de parte, <strong>para qué vehículo es</strong>, nuevo/usado/reconstruido, fracción/HTS si existe, origen real y prueba T-MEC, valor/moneda, cantidad, peso bruto y medidas por bulto/pallet, empaque, hazmat, aduana y modo, fechas/ventana, quién paga arancel/MPF/bond, seguro, entregas/accesos (residencial, liftgate), vigencia y qué excluye (inspección, demoras, rectificación, almacenaje, transfer, puente).</p>
+<h3>Antes de llevar un contacto como firme</h3>
+<p>Confirma por teléfono y por escrito: patente o autorización propia o corresponsal en Colombia y Nuevo Laredo; broker de EE.UU. propio o aliado, licencia CBP, quién presenta el entry y quién pone bond/IOR; si acepta pieza suelta, pallet y LTL o solo volumen; domicilio real de bodega y horarios; correo que sí contesta y ejecutivo; certificaciones con alcance y vigencia, no logo; tarifa desglosada con vigencia; tiempo de respuesta y a quién llamar fuera de horario.</p>
+</section>
+
+<section data-t="Cómo se cotiza">
+<h2>Cómo se cotiza una autoparte</h2>
+<h3>La cadena completa (landed cost)</h3>
+<div class="chain" id="chain"></div>
+<p>El arancel de EE.UU. se calcula en general sobre el <strong>valor en aduana de la mercancía</strong> (valor de transacción con ajustes), no sobre el precio puesto en destino con flete internacional y seguro ya sumados si están separados y documentados; la base la confirma el broker <span class="tag c">Dato de prensa o fuente secundaria</span>. <strong>Explosivos:</strong> inspección secundaria, reclasificación, perder T-MEC, entry formal inesperada, almacenaje, entrega fallida, medidas falsas.</p>
+
+<div class="grid2">
+<div class="card"><h4>El radiador es volumen, no peso</h4><p>Peso facturable = el mayor entre real y volumétrico, por pieza. DHL Express publica divisor 5,000 cm³/kg; FedEx 5,000 con excepciones; UPS varía por servicio. No es divisor universal <span class="tag b">Empresa o gobierno estatal y prensa</span>.</p><p><strong>Ejemplo aritmético, no precio:</strong> caja 80×60×15 cm = 72,000 cm³ ÷ 5,000 = <strong>14.4 kg volumétricos</strong> antes de redondeos, aunque pese 6 kg. Ahí es donde una cotización automática cobra mal.</p></div>
+<div class="card"><h4>Clasificación: ¿para qué vehículo?</h4><p>8708 partes; <strong>8708.91 = radiadores y sus partes</strong>. En EE.UU. hay seis líneas: tractor agrícola libre; otros vehículos 8708.91.50.00 al 2.5% general; partes con tasas distintas <span class="tag c">Dato de prensa o fuente secundaria, sobre HTSUS Rev. 24</span>. México: 8 dígitos + NICO; EE.UU.: 10 dígitos. Solo coinciden con seguridad los 6 del Sistema Armonizado. La confirma agente/broker. Un kit knock-down pierde la exención T-MEC de 232 aunque sus piezas sueltas calificaran <span class="tag">Dato oficial · CBP</span>.</p></div></div>
+
+<h3>Origen T-MEC</h3>
+<p><strong>Salir de México ≠ originario de México.</strong> Las tablas automotrices (75% / 70% / 65% de costo neto) son para <strong>equipo original</strong>; una pieza de repuesto normalmente se juzga por la regla específica general de su subpartida. No digas “el radiador necesita 75%” sin saber uso, vehículo y regla exacta <span class="tag c">Dato de prensa o fuente secundaria</span>. No hay formato oficial de certificación: 9 datos mínimos del Anexo 5-A, firmada con respaldo. La certificación no crea el origen, solo lo declara, y CBP puede verificarlo.</p>
+
+<h3>Aranceles al 10-dic-2026 — fecha siempre cada cifra</h3>
+<ul>
+<li><strong>Sección 232:</strong> 25% adicional sobre partes <strong>listadas</strong> de pasajeros y camionetas ligeras desde el 3-may-2025 <span class="tag">Dato oficial</span>; desde el 1-nov-2025, 25% a medianos/pesados y sus partes listadas, 10% a autobuses <span class="tag">Dato oficial</span>. El radiador está listado <strong>con alcance por uso</strong>: de tractor agrícola probablemente fuera de 232, y entonces se revisa el 301 <span class="tag c">Dato de prensa o fuente secundaria</span>.</li>
+<li><strong>Partes listadas que califican T-MEC: 0% de 232</strong> hasta que Comercio publique el proceso para gravar solo su contenido no estadounidense; al corte seguían exentas según los seguimientos revisados <span class="tag c">Dato de prensa o fuente secundaria</span>.</li>
+<li><strong>IEEPA terminado:</strong> Learning Resources v. Trump, 20-feb-2026; CBP dejó de cobrarlo el 24-feb-2026 <span class="tag c">Dato de prensa o fuente secundaria</span>. El recargo de Sección 122 expiró el 24-jul-2026: no se cotiza hoy.</li>
+<li><strong>Sección 301 trabajo forzoso:</strong> desde el 24-jul-2026, productos de México pagan <strong>10% adicional</strong>, salvo mercancía libre bajo T-MEC, partidas 232 enumeradas en la nota 52(f) y listas de exención. Está impugnado, pero el litigio no suspendió el cobro: se cotiza como vigente <span class="tag c">Dato de prensa o fuente secundaria</span>. Las listas 301 contra China sí se apilan junto al 232. El apilamiento se resuelve línea por línea.</li>
+<li><strong>MPF</strong> de entry formal: 0.3464% del valor, mínimo <strong>US$34.58</strong> y máximo <strong>US$670.86</strong> por entry desde el 1-oct-2026; mercancía originaria T-MEC que cumple requisitos, exenta <span class="tag">Dato oficial</span>. HMF solo marítimo: por tierra no nace.</li>
+<li><strong>T-MEC:</strong> en la revisión del 1-jul-2026 EE.UU. no confirmó la extensión por 16 años; el tratado no terminó, sigue en principio hasta el 1-jul-2036 salvo retiro o acuerdo, con revisiones anuales <span class="tag c">Dato de prensa o fuente secundaria</span>. Ninguna tarifa T-MEC se promete a años.</li></ul>
+
+<h3>El mismo radiador, tres mundos</h3>
+<p class="small mut">Ejemplo acotado: radiador de auto/camioneta 8708.91.50.00. Tractor u otra línea libre: el ejemplo no aplica. AD/CVD, si existiera, va aparte.</p>
+<div class="grid">
+<div class="card"><div class="n">0%</div><h4>Producto de México, califica y se reclama T-MEC</h4><p>0% base + 0% 232 + sin 301 de trabajo forzoso + MPF exento.</p></div>
+<div class="card"><div class="n">27.5%</div><h4>Producto de México que no califica o no se reclama</h4><p>2.5% + 25% de 232, sin ese 301 por estar en 232, más MPF si la entry es formal.</p></div>
+<div class="card"><div class="n">52.5%</div><h4>Origen real China, aunque salga de México</h4><p>Puede sumar 2.5% + 25% de 232 + 25% de 301 contra China <span class="tag c">Dato de prensa o fuente secundaria</span>.</p></div></div>
+
+<h3>De minimis y tipo de entry</h3>
+<p>Tratamiento libre de arancel suspendido para todos los países desde el 29-ago-2025, suspensión indefinida el 24-jun-2026, derogación legal de la exención comercial el 1-jul-2027 <span class="tag">Dato oficial · CBP</span>. Entry informal: hasta US$2,500, <strong>excepto artículos de más de US$250 clasificados en el Capítulo 99, subcapítulos III y IV</strong> (19 CFR 143.21(a)), donde viven 232 y el 301 de trabajo forzoso <span class="tag">Dato oficial</span>.</p>
+<div class="danger"><strong>Traducción:</strong> un radiador no T-MEC de US$400 con 232 no es informal por ser barato: hoy va <strong>formal, con bond y MPF</strong>. CBP propuso el 8-oct-2026 quitar ese tope, pero al corte es propuesta, no regla vigente <span class="tag">Dato oficial</span>.</div>
+<p>El importador de registro responde por el arancel aunque el broker presente; puede ser no residente con agente residente, número de importador y bond, pero hay regla CBP de nov-2026 sobre IOR extranjero con efecto anunciado en 2027 que hay que verificar antes de diseñar un DDP <span class="tag c">Dato de prensa o fuente secundaria</span>. <strong>DDP sin IOR elegible, bond y broker que acepte, es promesa vacía.</strong></p>
+
+<h3>Documentos, Incoterms y modos</h3>
+<p><strong>Documentos:</strong> CFDI con Complemento de Comercio Exterior en exportación definitiva, packing list, pedimento <strong>A1</strong> (la paquetería puede ir por procedimiento simplificado <strong>T1</strong>), COVE (no confundir con Manifestación de Valor), certificación de origen, BOL/carta porte, eManifest ACE, entry 3461 y entry summary 7501, bond según tipo. <strong>NHTSA</strong> exige declaración HS-7 también para un radiador sin FMVSS aplicable — no digas “al radiador no le toca nada” <span class="tag">Dato oficial</span>. EPA es vehículos y motores.</p>
+<p><strong>Incoterms® 2020, siempre con lugar exacto y edición:</strong> EXW choca en México con quién es exportador ante el SAT, FCA suele ser más limpio; DAP, el comprador importa y paga aranceles; DDP, el vendedor además importa y paga derechos. “Envío incluido” sin Incoterm = disputa <span class="tag c">Dato de prensa o fuente secundaria</span>.</p>
+<div class="grid">
+<div class="card"><h4>Parcel</h4><p>1 pieza, urgencia, si el volumen no castiga <strong>y</strong> el tipo de entry lo permite.</p></div>
+<div class="card"><h4>LTL / consolidado</h4><p>Pallets recurrentes con bodega en Laredo; repartir pedimento y entry.</p></div>
+<div class="card"><h4>FTL / transfer</h4><p>Volumen, control, hazmat o sobredimensión.</p></div></div>
+<p>Cotiza <strong>ventana + supuestos</strong> (documentos completos, sin secundaria), nunca fecha falsa. Criterio: costo por kg facturable + costos fijos aduanales repartidos + riesgo.</p>
+</section>
+
+<section data-t="Tu valor vs. IA">
+<h2>Tu valor frente a la IA</h2>
+<div class="grid2">
+<div class="card"><h4>La IA lo hace mejor</h4><p>Catálogo, precio de la pieza, respuesta 24/7, aritmética, borradores.</p></div>
+<div class="card"><h4>Ahí se rompe</h4><p>Tarifas no publicadas o vencidas, quién contesta, capacidad real hoy, clasificación y origen con datos incompletos, retención, medidas falsas, tipo de cambio, negociar, llamar a las 21:00.</p></div></div>
+<p>Y la responsabilidad: <strong>ni la IA ni tú firman el pedimento o la entry</strong>; firman agente o agencia, broker e importador. Tu valor es que nadie firme con datos podridos y que quede rastro de quién decidió qué.</p>
+<div class="say"><div class="lab">Frase para la entrevista</div><blockquote>“La IA cotiza en segundos lo que yo dejé verificado. Yo decido qué puede cotizar sola, qué reviso y qué no se cotiza sin humano.”</blockquote></div>
+
+<h3>Tu plan 30 / 60 / 90</h3>
+<div class="grid">
+<div class="card"><div class="n">30</div><p>Con operaciones, volumen, CP frecuentes, RFC/IOR y permiso de pedir tarifas a nombre de la empresa sobre la mesa — sin volumen, las agencias dan lista o no contestan: mapa de operaciones, matriz de contactos con respaldo por aduana y modo, tarifas pedidas con formato único, auditoría de cotizaciones pasadas.</p></div>
+<div class="card"><div class="n">60</div><p>Tarifario vivo con vigencia; familias de piezas que concentran ventas y las que ya dolieron, medidas y clasificadas por agente con fecha y uso del vehículo; <strong>semáforo verde / ámbar / rojo</strong>; SLA de respuesta.</p></div>
+<div class="card"><div class="n">90</div><p>Dos rutas en el cotizador donde el modo lo justifique, cotizado vs. real, acuerdos de volumen, tablero.</p></div></div>
+<p><strong>Indicadores tuyos, sin prometer cifra:</strong> tiempo a cotización completa, error cotizado-real con signo y por renglón, % de cotizaciones con tarifa vencida, detenciones por documento evitable separadas de inspección aleatoria, costo aduanal fijo por embarque según modo. La conversión se mira juntos: también depende del precio de la pieza y de ventas.</p>
+<p><strong>Cómo se distinguen:</strong> precio puesto en destino en minutos <strong>cuando la pieza es verde</strong> (medida, origen, vehículo, CP e IOR conocidos y tarifas vigentes), ventana honesta, con/sin impuestos explicado, alertas, hitos. Si falta el origen, un número rápido es un error rápido.</p>
+
+<h3>Preguntas difíciles</h3><div id="qa"></div>
+<h3>Preguntas inteligentes que tú haces</h3>
+<ul><li>¿Sus piezas son nuevas de repuesto, usadas o equipo original, y de qué origen real?</li><li>¿Hoy quién es el importador de registro cuando venden a EE.UU.? ¿Venden DDP?</li><li>¿Volumen y CP frecuentes?</li><li>¿Qué error de cotización les dolió?</li><li>¿Tendré acceso a costos reales y a quien programa la IA?</li></ul>
+</section>
+
+<section data-t="Lo que debes saber">
+<h2>Lo que debes saber</h2>
+<div class="grid">
+<div class="card"><h4>Día 1</h4><p>Cadena de costos, volumen, vehículo + origen real, US$250 del Capítulo 99, no firmar, Colombia vs. Nuevo Laredo y la carretera en dos tiempos.</p></div>
+<div class="card"><h4>En 3 meses</h4><p>Fracciones frecuentes con agente, PGA, LTL, tipo de cambio, SLA.</p></div>
+<div class="card"><h4>Siempre confirmar</h4><p>Clasificación, origen, arancel Capítulo 99, permisos, DDP/IOR. Esas las cierra el agente o el broker, por escrito.</p></div></div>
+<h3>Glosario corto</h3><div class="gloss" id="gloss"></div>
+<h3>Errores que te dejan mal</h3>
+<div class="danger">Aduana nueva o “800” · 15 mil cruces hoy · menos impuestos federales · tres horas ya · Interserrana al 80% y gratis · FAST porque el chofer tiene tarjeta · precio sin medidas · “T-MEC porque salió de México” · “radiador 27.5%” sin vehículo ni origen · prometer fecha exacta.</div>
+</section>
+
+<section data-t="Fuentes">
+<h2>Fuentes y lo que no se pudo verificar</h2>
+<p class="mut">Corte: <strong>10 de diciembre de 2026</strong>. Pilotos, peajes y aranceles se mueven: vuelve a fechar antes de cotizar. Donde la primaria no se abrió (texto DOF de la regla 1.8.3 y Anexo 4 RMF 2026, comunicado USTR del 1-jul-2026, comunicado de Economía sobre agencias, HTSUS directo), la cifra va marcada como dato de prensa o fuente secundaria.</p>
+<h3>Fuentes principales</h3><ul id="sources"></ul>
+<h3>No verificado / no localizado</h3>
+<p>Concepto, vigencia, requisitos y monto del 50% de Colombia y tarifario CODEFRONT 2026; horario 7:00-8:00 para electrónicos cargados frente a CBP/ANAM; continuidad del piloto de vacíos tras el 12-dic-2026 y del piloto sabatino de World Trade tras el 6-mar-2027; conteo comercial hacia el norte comparable al del operador; documento de la Ciudad de Laredo por los casi US$137m; actas de licitación de Tamaulipas y fallo de etapa 2; término y costo final de los tres puentes; concesionaria y tarifa de SLP-Matehuala; si la Interserrana será libre o de cuota, conclusión real de tramos 1 y 3, ahorro real con tráiler y restricciones a pesados; declaratoria DOF del polo Anáhuac; tasa exacta del 232 de metales para una parte 8708 fuera de lista; fecha y alcance finales de la regla CBP de IOR extranjero para 2027; tabla T-MEC exacta del radiador de equipo original; patentes o autorizaciones propias por aduana y licencias CBP salvo lo publicado; reseñas comparables; tarifas de agencias, broker, parcel, LTL, transfer actual, bodega y seguro <span class="tag d">Solo se sabe pidiendo cotización</span>.</p>
+<p><strong>Ausencia de hallazgo no es prueba de inexistencia.</strong> Todo eso va como [por confirmar] o como algo que solo se sabe pidiendo cotización, no como falso. Sale únicamente con cotización directa, con los datos de la pestaña de contactos.</p>
+</section>
+</main>
+<p class="foot">Preparado para Karla · Corte 10 de diciembre de 2026 · Cada cifra lleva su etiqueta: dato oficial, lo que dice la empresa o el gobierno estatal, dato de prensa o fuente secundaria, o solo se sabe pidiendo cotización.</p>
+</div>
+<script>
+var secs=[].slice.call(document.querySelectorAll('section')),nav=document.getElementById('tabs');
+function mostrar(i,alinear){
+ var barraArriba=nav.getBoundingClientRect().top; /* donde el usuario toco la barra */
+ secs.forEach(function(x,j){x.classList.toggle('on',i===j);nav.children[j].setAttribute('aria-selected',i===j?'true':'false')});
+ if(!alinear)return;
+ /* Solo cambia lo que va debajo de la barra: la seccion nueva arranca desde su
+    principio, pegada bajo la barra, sin animacion y sin pasar por ningun principio
+    de pagina. main conserva altura de una pantalla, asi que una seccion corta
+    no le quita altura al documento ni hace brincar la vista hacia arriba. */
+ var destino=secs[i].getBoundingClientRect().top+window.scrollY-barraArriba-nav.offsetHeight;
+ window.scrollTo(0,Math.max(0,Math.round(destino)));}
+secs.forEach(function(s,i){var b=document.createElement('button');b.type='button';b.textContent=s.dataset.t;b.setAttribute('role','tab');
+b.addEventListener('pointerdown',function(e){e.preventDefault()}); /* el enfoque no mueve la pantalla */
+b.addEventListener('click',function(){mostrar(i,true)});
+nav.appendChild(b)});mostrar(0,false);
+
+var risky=[
+["“La aduana 800 es nueva, mueve 7,000 cruces diarios y va a 15,000, con menos impuestos.”","“Aduana de Colombia, clave 80, puente desde 1991. El operador contó unos 296 mil comerciales hacia el sur en el año fiscal 2026, uno de cada diez de los Dos Laredos; lo demás es discurso sin metodología. Y el descuento anunciado es de derechos del puerto, sin reglas publicadas: IGI, IVA, DTA y arancel de EE.UU. no los mueve un gobernador.”"],
+["“La Interserrana va al 80%, será gratis y nos ahorra tres horas desde San Luis.”","“Faltan los 37-38 km de sierra, sin financiamiento cerrado; sin ese tramo no conecta. Los ahorros publicados van de una a casi dos horas según la fuente y ninguno se midió con tráiler cargado. Yo cotizo la ruta que existe hoy y dejo la otra lista.”"],
+["“Un radiador con T-MEC entra 0% y sin T-MEC paga 27.5%.”","“Depende del vehículo y del origen real: de auto listado y con T-MEC bien reclamado, 0%; producto de México que no califica, 2.5% + 25%; origen China aunque salga de México, puede pasar de 50%; y de tractor agrícola puede salir de la lista. La línea la cierra el broker.”"],
+["“La pieza suelta se va por paquetería barata porque vale menos de US$2,500.”","“El de minimis está suspendido y un artículo de más de US$250 con Capítulo 99 no puede ir en entry informal. Primero confirmo con el broker si va formal, porque bond y MPF cambian el precio.”"],
+["“Tengo los contactos y yo respondo legalmente; la IA no puede.”","“Traigo la matriz verificada en la página de cada empresa y mi primer trabajo es convertirla en contactos con nombre, tarifa y tiempo de respuesta. Ni la IA ni yo firmamos el pedimento o la entry: firman agente o agencia, broker e importador. Yo cuido que firmen con datos correctos y que la empresa sepa qué está prometiendo.”"]];
+var rsrc=["Dato oficial: DOF, clave 80, y Ciudad de Laredo FY2026 (295,986 hacia el sur, 9.9%). El descuento lo dicen el Puerto Colombia y la prensa (nov-2026); su alcance no está publicado.","Lo que dicen Nuevo León (21-jul-2026) y la prensa (nov-2026): tramo 2 de 37-38 km sin financiamiento; ahorros anunciados por el gobierno estatal en may-2025 y recogidos por la prensa en nov-2026.","Dato oficial de CBP: Sección 232 desde 3-may-2025. Dato de prensa o fuente secundaria: HTSUS Rev. 24 y línea 8708.91.50.00. Al 10-dic-2026.","Dato oficial de CBP: de minimis suspendido el 29-ago-2025; 19 CFR 143.21(a), tope de US$250 del Capítulo 99 e informal de US$2,500.","Contactos verificados en la página propia de cada empresa al 10-dic-2026; patentes y tarifas [por confirmar]: solo se saben pidiendo cotización."];
+document.getElementById('risky').innerHTML=risky.map(function(r,i){return '<div class="card" style="margin:10px 0"><p style="color:var(--red);font-weight:700;margin-top:0">✕ No: '+r[0]+'</p><p><strong style="color:var(--green)">✓ Sí:</strong> '+r[1]+'</p><p class="src" style="margin-bottom:0">Fuente: '+rsrc[i]+'</p></div>'}).join('');
+
+var contacts=[
+["Grupo Lopezadri — primera llamada",["867 719 4443","contacto@lopezadri.com","800 838 8883"],"Agencia aduanal mexicana; publica servicio por Colombia, oficina en Nuevo Laredo (Aquiles Serdán 4704, Col. Campestre; el C.P. difiere entre sus páginas) y bodega en Laredo, TX (4519 Modern Ln) operada por Lopezadri Forwarding, 1-866-828-4011 / (956) 765-2574. [Por confirmar: especialidad automotriz y con qué patente despacha en Colombia.] Carga industrial, dos rutas.","https://www.lopezadri.com/aduana-colombia-nuevo-leon/"],
+["Fuzion",["867 749 0766","info@fuzionlaredo.com"],"Publica inicio en 2002 y estar ante las aduanas “240 de Nuevo Laredo y 800 de Colombia” (claves 24 y 80). Agencia, almacenaje, previo, transporte nacional propio según publica, puerta a puerta. Figura en un listado oficial de la ANAM de sociedades de 2018, ya viejo. Patente propia por aduana no nombrada.","https://www.fuzionlaredo.com/"],
+["Rago",["867 734 0241","867 715 1224","contacto@rago-group.com"],"Colombia (867) 734 0241 · Nuevo Laredo (867) 715 1224 · Laredo (956) 753 9524. Publica operar desde 1987 y manejar por Colombia desde 1995. Oficina en la propia Colombia: Privada Garita 111, Col. Fidenor. Patente propia en Colombia no nombrada.","https://rago-group.com/"],
+["Eilan",["+52 867 187 0075","+1 956 717 4150","operations@eilantrade.com"],"Solo embarques comerciales de empresas; no menaje ni vehículos personales. L-V 9:00-18:00. Publica despacho por Colombia y Nuevo Laredo, entrada en EE.UU., forwarding, cross-dock y hazmat; OEA según su propia página; “trabajamos con transportistas certificados CTPAT” — no C-TPAT propio. [Por confirmar: licencia de broker CBP y patente en Colombia.]","https://eilantrade.com/contacto/"],
+["Palos Garza",["867 718 1823"],"Agencia MX y agente en EE.UU. según publica, transporte, transfer, LTL y FTL, bodega seca y refrigerada, haz-mat; flotilla de cruce de 120 unidades según su página. En su página publica CTPAT, OEA, ISO-9001-2015 sin alcance ni vigencia. [Por confirmar antes de usarlo: contacto@palosgarza.com; bodegas actuales, patentes y operación propia para Colombia.] Para volumen.","https://www.palosgarza.com/"],
+["Azafra",["867 745 5930","info@azafra.mx","867 124 7957"],"MX 867 745 5930 · USA +1 956 717 3337 · WhatsApp 867 124 7957 · Av. Donato Guerra 511, Nuevo Laredo. El 867 713 6146 es de páginas viejas. Aduanas que lista: Nuevo Laredo, aeropuertos y puertos — Colombia no está en esa lista leída. [Por confirmar: broker de EE.UU. propio y si despacha Colombia.]","https://azafra.mx/contacto/"],
+["Grupo Ei",["comercial@grupoei.com.mx"],"Cotización: comercial@grupoei.com.mx. En su página publica 30 aduanas y 18 patentes del grupo, tarifa flat sin monto. Su FAQ: empresas con padrón y más de 10 embarques mensuales — no es primera llamada para pieza suelta.","https://www.grupoei.com.mx/"],
+["Joffroy",[],"Formulario de joffroy.com. [Por confirmar: info@joffroy.com.] En su página publica Monterrey, Nuevo Laredo, Laredo TX y Colombia, NL entre sus fronteras; 3 patentes mexicanas activas y licencia corporativa de broker en EE.UU. según la empresa. Patente específica para Colombia por confirmar.","https://www.joffroy.com/locations"],
+["Asoc. de Agentes Aduanales de Nuevo Laredo",["867 711 5800","info@aaanld.org"],"Av. César López de Lara 3603, Nuevo Laredo, 88260. Gremio/asesoría; no despacha carga del cliente.","https://www.aaanld.org/contacto"],
+["Asoc. de Agentes Aduanales de Colombia, N.L.",["867 711 2931"],"Agualeguas 106, Fracc. Puente Internacional Colombia, Anáhuac, 65000, según su sitio; también publica oficinas en Nuevo Laredo. Gremio local.","https://www.webaaacol.com/horarios-y-servicios/"]];
+document.getElementById('contacts').innerHTML=contacts.map(function(c){
+ return '<div class="card contact"><h4>'+c[0]+'</h4><div class="row">'+c[1].map(function(x){return '<button class="copy" data-v="'+x+'">⧉ '+x+'</button>'}).join('')+'</div><p class="small">'+c[2]+'</p><p class="src"><a href="'+c[3]+'" target="_blank" rel="noopener">Página de la empresa ↗</a></p></div>'}).join('');
+document.querySelectorAll('.copy').forEach(function(b){b.onclick=function(){var t=b.textContent;
+ if(navigator.clipboard)navigator.clipboard.writeText(b.dataset.v);b.textContent='✓ Copiado';setTimeout(function(){b.textContent=t},1400)}});
+
+var chain=["Pieza + empaque","Recolección / flete MX","Bodega / cross-dock","Agente + pedimento · DTA $463 · prevalidación $350+IVA","Transfer + puente (sentido correcto)","Broker / entry / bond","Arancel + MPF — el que explota","Flete EE.UU. parcel/LTL/FTL","Seguro","Entrega","Colchón FX / demora"];
+document.getElementById('chain').innerHTML=chain.map(function(x){return '<span>'+x+'</span>'}).join('<i>→</i>');
+
+var qa=[
+["¿Esto no lo puede hacer la inteligencia artificial?","“La IA cotiza en segundos lo que yo dejé verificado. Yo decido qué puede cotizar sola, qué reviso y qué no se cotiza sin humano.” Tarifas no publicadas, capacidad de hoy, origen incompleto, retenciones y negociación no viven en un catálogo."],
+["¿Tienes contactos?","“Traigo la matriz de a quién llamar por aduana y modo, verificada en la página de cada empresa; patentes, autorizaciones y tarifas, por confirmar por escrito. Mi primer trabajo es convertirla en contactos con nombre, tarifa y tiempo de respuesta. No les vendo amistades que no tengo.”"],
+["¿Eres agente aduanal?","“No. Coordino y no firmo; eso protege a la empresa. Y sé exactamente qué decisiones no son mías: clasificación, origen, Capítulo 99 y admisibilidad. Esas las cierra el agente o el broker, por escrito.”"],
+["¿Cuánto cuesta mandar un radiador a Texas?","“¿Nuevo o usado, para qué vehículo, origen real y T-MEC, medidas de caja, CP, quién es el importador de registro y urgencia? Con eso le digo en minutos qué vía conviene y qué renglón falta cerrar; si pasa de US$250 y lleva Capítulo 99, primero confirmo con el broker si va formal, porque eso cambia el precio. Sin esos datos, cualquier número es adivinar.”"],
+["¿Qué haces si retienen la carga?","Causa primero, agente/broker, documentos, cliente informado con costo y tiempo, y la lección entra al sistema para que la IA no vuelva a cotizar ese caso como verde."],
+["¿Por qué tú?","Contactos + datos vivos + responsabilidad de que la cotización sea defendible renglón por renglón, con fuente y vigencia."]];
+document.getElementById('qa').innerHTML=qa.map(function(x){return '<details><summary>'+x[0]+'</summary><p>'+x[1]+'</p></details>'}).join('');
+
+var gloss=[["Aduana","oficina/autoridad y su circunscripción; no es lo mismo que recinto"],["Recinto fiscalizado","inmueble autorizado a un particular para manejo, almacenaje y custodia"],["Pedimento","declaración MX (A1 definitiva, T1 paquetería simplificada)"],["Fracción / HTS","código de la mercancía; solo 6 dígitos coinciden entre países"],["Capítulo 99","donde viven los aranceles adicionales de EE.UU. (232, 301)"],["Valor en aduana","en EE.UU. normalmente valor de transacción con ajustes"],["DTA","derecho de trámite aduanero"],["Prevalidación","chequeo electrónico del pedimento"],["Previo","reconocimiento voluntario antes del despacho, no la inspección de la autoridad"],["Agente aduanal","persona física con patente"],["Agencia aduanal","persona moral autorizada tras la reforma vigente en 2026, según fuentes secundarias; llamarse “agencia” no prueba la autorización"],["Broker","licenciado por CBP para customs business"],["Forwarder","coordina transporte; no por eso presenta entries como broker"],["IOR","importador de registro; también puede ser no residente"],["Entry formal/informal","y el tope de US$250 del Capítulo 99"],["Bond","fianza ante CBP"],["ACE","sistema de CBP"],["PGA","otras agencias (NHTSA, EPA)"],["AD/CVD","antidumping y compensatorios"],["C-TPAT / OEA","seguridad de la cadena de suministro"],["FAST","carril de cadena completa aprobada; no se compra"],["T-MEC","preferencia por origen, no por procedencia"],["LTL / FTL","consolidado / caja completa"],["Transfer","drayage de cruce: quién cruza, espera, patio y eManifest"],["Cross-dock","traspaso sin guardar"],["Peso volumétrico","el que manda cuando la caja es grande y ligera"],["Landed cost","total en un punto e Incoterm dichos, con exclusiones explícitas"],["De minimis","exención de bajo valor suspendida; no confundir con informal ≤US$2,500"],["Sección 232","arancel de seguridad nacional por producto listado"],["Vigencia de tarifa","sin fecha, una tarifa no es un dato"]];
+document.getElementById('gloss').innerHTML=gloss.map(function(g){return '<div><strong>'+g[0]+'</strong> — '+g[1]+'</div>'}).join('');
+
+var sources=[
+["ANAM · Aduana Colombia · dato oficial","https://www.anam.gob.mx/aduana-colombia/"],
+["DOF · claves y horarios RGCE 2026 · dato oficial","https://dof.gob.mx/nota_detalle_popup.php?codigo=5778241"],
+["CBP · Puerto de Laredo 2304 · dato oficial","https://www.cbp.gov/about/contact/ports/laredo-texas-2304"],
+["CBP · piloto de vacíos en Colombia, 2-sep-2026 · dato oficial","https://www.cbp.gov/newsroom/local-media-release/cbp-announces-90-day-extended-hours-program-empty-trailers-colombia"],
+["CBP · FAST · dato oficial","https://www.cbp.gov/travel/trusted-traveler-programs/fast/overview"],
+["Ciudad de Laredo · sistema de puentes y conteos · dato oficial","https://www.cityoflaredo.com/departments/bridge-system"],
+["Ciudad de Laredo · peajes 2026-2029 · dato oficial","https://www.cityoflaredo.com/Home/Components/News/News/594/15?widgetId=41"],
+["Permiso presidencial Colombia, 13-jun-2025 · dato oficial","https://www.govinfo.gov/content/pkg/CFR-2026-title3-vol1/xhtml/CFR-2026-title3-vol1-other-id1245.html"],
+["Permiso Nuevo Laredo 4/5, 3-oct-2024 · dato oficial","https://www.govinfo.gov/content/pkg/FR-2024-10-08/pdf/2024-23401.pdf"],
+["TxDOT · ampliación World Trade · dato oficial","https://www.txdot.gov/projects/hearings-meetings/laredo/2026/world-trade-bridge-expansion-042126.html"],
+["Nuevo León · anuncio de expansión Colombia, 28-ago-2026 · lo dice el gobierno estatal","https://nl.gob.mx/es/boletines/anuncia-samuel-garcia-expansion-de-puente-laredo-colombia-obra-agilizara-y-duplicara-los"],
+["Puerto Colombia · horarios y paquete Jalisco · lo dice el gobierno estatal","https://puertocolombialaredo.com.mx/horarios/"],
+["SLP · autopista San Luis-Matehuala · lo dice el gobierno estatal","https://jec.slp.gob.mx/noticias/2026/4/6/supervisa-gobierno-estatal-autopista-san-luismatehuala/"],
+["CBP · de minimis y envíos de bajo valor · dato oficial","https://www.cbp.gov/newsroom/national-media-release/cbp-modernizes-low-value-shipment-processing"],
+["19 CFR 143 · entry informal y tope US$250 · dato oficial","https://www.ecfr.gov/api/renderer/v1/content/enhanced/2024-04-25/title-19?chapter=I&part=143&subpart=C"],
+["CBP · MPF · dato oficial","https://www.cbp.gov/trade/priority-issues/trade-agreements/merchandise-processing-fee"],
+["NHTSA · declaración HS-7 · dato oficial","https://www.nhtsa.gov/document/declaration-form-hs7"],
+["Esperas CBP en Colombia, en vivo","https://bwt.cbp.gov/details/07230403/COV"]];
+document.getElementById('sources').innerHTML=sources.map(function(s){return '<li><a href="'+s[1]+'" target="_blank" rel="noopener">'+s[0]+' ↗</a></li>'}).join('');
+</script></body></html>
